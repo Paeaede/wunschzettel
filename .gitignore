@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+
+# Lokale Tooling-Konfiguration
+.claude/
+
+# Original-Fotos vom handgeschriebenen Zettel (privat, nicht veröffentlichen)
+IMG-*.jpg
